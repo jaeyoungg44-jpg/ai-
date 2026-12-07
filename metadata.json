@@ -1,0 +1,6 @@
+{
+  "name": "등록금 실시간 증발 카운터",
+  "description": "지금 딴짓하면 등록금이 얼마 날아갈까? 대학생을 위한 실시간 등록금 증발 카운터 및 영수증 발행기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
